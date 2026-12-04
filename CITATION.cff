@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use opentwin-synthea in your work, please cite it as below."
+type: software
+title: opentwin-synthea
+abstract: >-
+  Deterministic Synthea FHIR R4 cohorts, synthetic ECG, EEG and wearable
+  signals for the same people, and Cohort Studio, a local web app to build,
+  run and explore them. All data it produces is synthetic.
+authors:
+  - family-names: Dike
+    given-names: Peter
+    alias: CPD9
+repository-code: "https://github.com/Opening-Science/opentwin-synthea"
+license: MIT
+version: 0.1.0
+keywords:
+  - synthetic data
+  - Synthea
+  - FHIR
+  - ECG
+  - EEG
+  - wearables
