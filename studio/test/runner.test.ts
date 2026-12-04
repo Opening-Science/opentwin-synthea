@@ -49,6 +49,9 @@ describe('catalogue helpers', () => {
   it('reads quoted CSV fields', () => {
     expect(csvFields('35000,017,"Abanda, Town",Alabama,218', 4)).toEqual(['35000', '017', 'Abanda, Town', 'Alabama']);
   });
+  it('reads escaped quotes inside a quoted CSV field', () => {
+    expect(csvFields('1,2,"Fort ""Big"" Town",Texas,218', 4)).toEqual(['1', '2', 'Fort "Big" Town', 'Texas']);
+  });
   it('lists cities per state, sorted and de-duplicated', () => {
     const csv =
       'ID,COUNTY,NAME,STNAME\n1,1,Boston,Massachusetts\n2,1,Amherst,Massachusetts\n3,2,Boston,Massachusetts\n4,1,Austin,Texas\n';
