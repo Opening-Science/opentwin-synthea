@@ -1,5 +1,8 @@
 # opentwin-synthea
 
+[![CI](https://github.com/Opening-Science/opentwin-synthea/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Opening-Science/opentwin-synthea/actions/workflows/ci.yml)
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
+
 Deterministic [Synthea](https://github.com/synthetichealth/synthea) FHIR R4
 cohorts, the signals Synthea does not simulate (ECG, EEG and wearable data)
 for the same people, and Cohort Studio, a local web app to build, run and
@@ -9,6 +12,15 @@ explore them.
 is for research, software testing and non-medical wellness work only. It is
 not clinically validated and must not guide care; see
 [intended use](docs/INTENDED-USE.md).
+
+## Where to start
+
+- **See it work:** `pnpm install && pnpm test` needs no Java and no Synthea download.
+  Then try the quick start below.
+- **Pick something small:** issues labelled
+  [good first issue](https://github.com/Opening-Science/opentwin-synthea/labels/good%20first%20issue).
+- **Before a pull request:** read [CONTRIBUTING](CONTRIBUTING.md) and the
+  [code of conduct](CODE_OF_CONDUCT.md).
 
 ## Quick start
 

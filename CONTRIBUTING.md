@@ -4,6 +4,8 @@
 2. Branch from `main` as `<issue-number>-<slug>`, for example `12-keep-module-paths`.
 3. One concern per pull request. Fill in the template: What, Behaviour, How tested, Closes #n.
 4. Sign your commits (`git commit -S`); `main` accepts signed commits only.
+   Do not add AI attribution lines (such as `Co-authored-by` for a tool) to
+   commits or pull requests.
 5. Before you push:
 
    ```bash
