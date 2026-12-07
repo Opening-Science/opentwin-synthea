@@ -9,14 +9,17 @@ import { readZipEntries } from './zip.ts';
 
 export type Catalog = { conditions: CatalogCondition[]; moduleFiles: number; cities: Record<string, string[]> };
 
-/** First `n` fields of one CSV line, honouring double quotes. */
+/** First `n` fields of one CSV line, including doubled quotes inside quoted fields. */
 export function csvFields(line: string, n: number): string[] {
   const out: string[] = [];
   let i = 0;
   while (out.length < n && i <= line.length) {
     if (line[i] === '"') {
-      const end = line.indexOf('"', i + 1);
-      out.push(line.slice(i + 1, end === -1 ? undefined : end));
+      let end = line.indexOf('"', i + 1);
+      while (end !== -1 && line[end + 1] === '"') {
+        end = line.indexOf('"', end + 2);
+      }
+      out.push(line.slice(i + 1, end === -1 ? undefined : end).replaceAll('""', '"'));
       i = (end === -1 ? line.length : end) + 2;
     } else {
       const end = line.indexOf(',', i);
